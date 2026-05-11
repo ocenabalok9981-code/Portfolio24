@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>The Gold Reserve | মার্কেন্টাইলবাদ (বাণিজ্যবাদ) – বিস্তারিত ইতিহাস</title>
+    <!-- Google Fonts + Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #e9e0ce;
+            font-family: 'Inter', sans-serif;
+            color: #2f241b;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .vintage-font {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* ভিন্টেজ গোল্ড অ্যাকসেন্ট */
+        .section-title {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #aa823b, #5e3e1a);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            border-left: 7px solid #b8860b;
+            padding-left: 25px;
+            margin: 60px 0 30px 0;
+        }
+
+        .gold-border {
+            border-bottom: 3px solid #c9972e;
+            width: 90px;
+            margin: 20px 0;
+        }
+
+        /* কার্ড স্টাইল – পুরনো পার্চমেন্ট */
+        .mercantile-card {
+            background: #fdf8ef;
+            border-radius: 40px;
+            box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            transition: all 0.3s ease;
+            border: 1px solid #e7dbbc;
+        }
+        .mercantile-card:hover {
+            transform: translateY(-6px);
+            border-color: #d6a53a;
+            box-shadow: 0 30px 35px -12px #b97f2a40;
+        }
+
+        .icon-gold {
+            font-size: 2.5rem;
+            color: #c48a2c;
+            margin-bottom: 1rem;
+        }
+
+        /* গ্রিড */
+        .grid-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .impact-list {
+            background: #f7efdf;
+            border-radius: 32px;
+            padding: 1.8rem;
+        }
+
+        /* মেমরি ভল্ট */
+        .memory-vault {
+            background: #4a3627;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.05"><path fill="none" stroke="%23dbb05c" d="M20,20 L80,20 M20,40 L80,40 M20,60 L80,60 M20,80 L80,80"/><circle cx="50" cy="50" r="10" stroke="%23e2bc77"/></svg>');
+            border-radius: 56px;
+            padding: 2.5rem;
+            margin: 70px 0 60px;
+            color: #fff5e6;
+        }
+        .formula-badge {
+            background: #e8b55a;
+            color: #2c241a;
+            border-radius: 100px;
+            padding: 8px 24px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 8px 8px 0 0;
+        }
+
+        /* কার্টুন গাইড */
+        .cartoon-guide {
+            position: fixed;
+            bottom: 30px;
+            right: 25px;
+            z-index: 999;
+            background: #4f3a28e0;
+            backdrop-filter: blur(10px);
+            border-radius: 60px;
+            padding: 8px 20px 8px 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            border: 1px solid #e4b456;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        .cartoon-guide:hover {
+            background: #6e4f33;
+            transform: scale(1.02);
+        }
+        .cartoon-avatar {
+            background: #cf9a46;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+
+        /* 2D ম্যাপ অ্যানিমেশন */
+        .map-deco {
+            position: relative;
+            overflow: hidden;
+            background: #b6925e20;
+            border-radius: 48px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid #bc9a60;
+        }
+
+        @media (max-width: 800px) {
+            .section-title { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- কার্টুন গাইড : মিস্টার মার্চেন্ট (তলোয়ার + সোনার থলে) -->
+<div class="cartoon-guide" id="merchantGuide">
+    <div class="cartoon-avatar">
+        🧙💰
+    </div>
+    <div>
+        <strong style="color:#fbdf96;">মিস্টার মার্চেন্ট</strong><br>
+        <span style="font-size: 0.7rem;">"৪-টি 'স' : সোনা, সুরক্ষা, স্বার্থ, সাম্রাজ্য!"</span>
+    </div>
+</div>
+
+<!-- হিরো সেকশন : নটিক্যাল থিম -->
+<section style="min-height: 85vh; display: flex; align-items: center; background: linear-gradient(115deg, #cfbc93, #f9efdf); position: relative; overflow: hidden;">
+    <div class="container">
+        <div style="max-width: 800px;">
+            <span style="background: #ab7a38; color:#ffefcf; padding: 5px 20px; border-radius: 40px;"><i class="fas fa-ship"></i> ১৬শ–১৮শ শতক: ইউরোপের স্বর্ণলালসা</span>
+            <h1 style="font-size: 4.2rem; margin-top: 1rem; line-height: 1.1;">মার্কেন্টাইলবাদ<br>(বাণিজ্যবাদ)</h1>
+            <div class="gold-border"></div>
+            <p style="font-size: 1.3rem; margin: 20px 0;">"রপ্তানি বাড়াও, সোনা জমাও, আর উপনিবেশ দিয়ে ভরে দাও নিজের ভান্ডার।"</p>
+            <p><i class="fas fa-coins"></i> Bullionism &nbsp;|&nbsp; <i class="fas fa-chart-line"></i> অনুকূল বাণিজ্য ভারসাম্য &nbsp;|&nbsp; <i class="fas fa-globe"></i> উপনিবেশবাদ</p>
+        </div>
+    </div>
+    <div style="position: absolute; right: -30px; bottom: 0; opacity: 0.1; font-size: 18rem;">⚓💰</div>
+</section>
+
+<main class="container">
+    <!-- ১. সংজ্ঞা ও মৌলিক ধারণা -->
+    <div>
+        <h2 class="section-title"><i class="fas fa-gem"></i> মার্কেন্টাইলবাদ আসলে কী?</h2>
+        <div class="mercantile-card">
+            <p style="font-size: 1.2rem; line-height: 1.6;">মার্কেন্টাইলবাদ বা বাণিজ্যবাদ হলো ১৬শ থেকে ১৮শ শতাব্দী পর্যন্ত ইউরোপের প্রধান অর্থনৈতিক মতবাদ। <strong>একটি দেশের শক্তি ও সম্পদ নির্ভর করে তার কাছে সঞ্চিত সোনা ও রূপার পরিমাণের ওপর</strong> – এই ধারণাকে কেন্দ্র করেই গড়ে ওঠে পুরো নীতি। সংক্ষেপে: <em>"বেশি রপ্তানি করো, কম আমদানি করো, আর উপনিবেশ থেকে কাঁচামাল লুটে নাও।"</em></p>
+            <div class="gold-border" style="width: 60px;"></div>
+            <p><i class="fas fa-lightbulb"></i> সহজ মুখস্থ সংজ্ঞা: **"পৃথিবীর সম্পদ সীমিত, তাই আমার সোনা বাড়লে অন্যের কমবে – আর সেটাই আমার শক্তি।"**</p>
+        </div>
+    </div>
+
+    <!-- ২. মূল বৈশিষ্ট্য (৪টি পিলার) -->
+    <h2 class="section-title"><i class="fas fa-crown"></i> মূল স্তম্ভ : ৪টি সোনালি নীতি</h2>
+    <div class="grid-features">
+        <div class="mercantile-card">
+            <i class="fas fa-coins icon-gold"></i>
+            <h3>১. বুলিয়নিজম (Bullionism)</h3>
+            <p>সোনা ও রূপার সঞ্চয় করাই প্রধান লক্ষ্য। দেশ থেকে মূল্যবান ধাতু বেরিয়ে যাওয়া কঠোরভাবে নিষিদ্ধ। বিশ্বাস করা হতো – যত বেশি সোনা, তত বেশি যুদ্ধ ও অর্থনৈতিক ক্ষমতা।</p>
+            <small><i class="fas fa-lightbulb"></i> মুখস্থ ট্রিক: "সোনার পাহাড় = শক্তির আধার"</small>
+        </div>
+        <div class="mercantile-card">
+            <i class="fas fa-chart-simple icon-gold"></i>
+            <h3>২. অনুকূল বাণিজ্য ভারসাম্য</h3>
+            <p>রপ্তানি > আমদানি। অন্যের কাছ থেকে কেনা যতটা সম্ভব কমানো, আর বেশি দামে পণ্য বিক্রি করে সোনার পার্থক্য আদায় করা। অতিরিক্ত আমদানি রোধে শুল্ক বেড়ে যেত।</p>
+            <small><i class="fas fa-lightbulb"></i> ট্রিক: "রপ্তানি লাভ, আমদানি ক্ষতি – এটাই সূত্র"</small>
+        </div>
+        <div class="mercantile-card">
+            <i class="fas fa-flag-checkered icon-gold"></i>
+            <h3>৩. উপনিবেশবাদ ও কাঁচামাল</h3>
+            <p>উপনিবেশ (ভারত, আমেরিকা) থেকে সস্তায় কাঁচামাল (তুলা, চিনি) নেওয়া এবং সেই উপনিবেশেই উচ্চমূল্যে তৈরি পণ্য বিক্রি করা। উপনিবেশগুলো কেবল মাতৃদেশের জন্যই ব্যবসা করতে পারত।</p>
+            <small><i class="fas fa-lightbulb"></i> ট্রিক: "উপনিবেশ = কাঁচামালের ধান্ডাবাড়ি ও পণ্যের বন্দি বাজার"</small>
+        </div>
+        <div class="mercantile-card">
+            <i class="fas fa-gavel icon-gold"></i>
+            <h3>৪. রাষ্ট্রীয় হস্তক্ষেপ ও শুল্ক</h3>
+            <p>বিদেশি পণ্যের ওপর চড়া শুল্ক আরোপ, দেশীয় শিল্পকে ভর্তুকি, এবং বাণিজ্যিক কোম্পানিগুলোকে একচেটিয়া বিশেষাধিকার (যেমন ঈস্ট ইন্ডিয়া কোম্পানি) দেওয়া।</p>
+            <small><i class="fas fa-lightbulb"></i> ট্রিক: "রাজা–মন্ত্রী মিলে বাজার সাজায়, শুল্ক দিয়ে বিদেশি পণ্য ঠেকায়"</small>
+        </div>
+    </div>
+
+    <!-- ৩. প্রভাব : সাম্রাজ্য, যুদ্ধ, শিল্পায়ন -->
+    <h2 class="section-title"><i class="fas fa-globe-europe"></i> মার্কেন্টাইলবাদের প্রভাব (The Global Ripple)</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.8rem;">
+        <div class="impact-list"><i class="fas fa-landmark" style="font-size: 2rem; color: #b47c2e;"></i><h3>সাম্রাজ্যবাদী প্রতিযোগিতা</h3>ইংরেজ, ফরাসি, স্প্যানিশ ও ডাচরা উপনিবেশ দখলে রক্তক্ষয়ী যুদ্ধ বাঁধায়। ‘বাণিজ্যের জন্য যুদ্ধ’ সাধারণ ঘটনা হয়ে ওঠে।</div>
+        <div class="impact-list"><i class="fas fa-swords" style="font-size: 2rem; color: #b47c2e;"></i><h3>বাণিজ্যিক যুদ্ধ</h3>ইংল্যান্ড ও হল্যান্ডের মধ্যে অ্যাংলো-ডাচ ওয়ার, স্প্যানিশ আর্মাডার পতন – সবই বাণিজ্য পথ নিয়ন্ত্রণের লড়াই।</div>
+        <div class="impact-list"><i class="fas fa-industry" style="font-size: 2rem; color: #b47c2e;"></i><h3>শিল্পায়নের বীজ</h3>দেশীয় শিল্প রক্ষার নীতি কুটির শিল্প ও কারখানা গঠনে উৎসাহ দেয়, যা পরবর্তীতে শিল্প বিপ্লবের পথ প্রস্তুত করে।</div>
+        <div class="impact-list"><i class="fas fa-chart-line" style="font-size: 2rem; color: #b47c2e;"></i><h3>দাসপ্রথা ও ত্রিভুজ বাণিজ্য</h3>আফ্রিকা থেকে দাস, আমেরিকায় চিনি ও তুলা, ইউরোপে তৈরি পণ্য – ভয়াবহ মানবিক বিপর্যয় সৃষ্টি হয়।</div>
+    </div>
+
+    <!-- ৪. পতনের কারণ : অ্যাডাম স্মিথ ও মুক্ত বাণিজ্য -->
+    <div class="mercantile-card" style="margin: 50px 0;">
+        <i class="fas fa-book icon-gold"></i>
+        <h3>📉 কেন পতন হলো? – অ্যাডাম স্মিথের অভিযান</h3>
+        <p>১৭৭৬ সালে <strong>অ্যাডাম স্মিথ</strong> তার বিখ্যাত গ্রন্থ <em>"The Wealth of Nations"</em>-এ মার্কেন্টাইলবাদকে আক্রমণ করেন। তিনি বলেন: প্রকৃত সম্পদ সোনা জমানো নয়, বরং উৎপাদন ও মুক্ত বাণিজ্য। প্রতিটি দেশের উচিত তার তুলনামূলক সুবিধা অনুযায়ী পণ্য তৈরি ও বিনিময় করা। মুক্ত বাণিজ্যের মাধ্যমে সব দেশ লাভবান হয়। ধীরে ধীরে লাৎসেজ ফেয়ার (Laissez-faire) নীতি মার্কেন্টাইলবাদ প্রতিস্থাপন করে।</p>
+        <div class="gold-border" style="width: 50px;"></div>
+        <p><i class="fas fa-lightbulb"></i> মুখস্থ ট্রিক: "অ্যাডামের কলমে ধ্বংস বাণিজ্যবাদের দালান"</p>
+    </div>
+
+    <!-- দ্রুত মুখস্থ মেমোরি ভল্ট : ৪-টি 'স' ফর্মুলা -->
+    <div class="memory-vault">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px;">
+            <div>
+                <i class="fas fa-brain" style="font-size: 2.5rem; color: #fada7a;"></i>
+                <h2 style="font-size: 2rem; margin: 10px 0;">🧠 "৪-টি স" – ম্যাজিক ফর্মুলা</h2>
+                <p>পরীক্ষায় এই বড় উত্তর নির্ভুলভাবে লিখতে মনে রাখো:</p>
+                <div style="margin: 20px 0;">
+                    <span class="formula-badge">১. সোনা ও রূপা – বুলিয়নিজম ও সঞ্চয়</span>
+                    <span class="formula-badge">২. সুরক্ষা – শুল্ক, রাষ্ট্রীয় হস্তক্ষেপ</span>
+                    <span class="formula-badge">৩. স্বার্থ – রপ্তানি বাড়ানো, আমদানি কমানো</span>
+                    <span class="formula-badge">৪. সাম্রাজ্য – উপনিবেশ দখল ও শোষণমূলক বাণিজ্য</span>
+                </div>
+                <button id="revisionBtn" style="background:#dea851; border: none; padding: 12px 28px; border-radius: 40px; font-weight: bold; color:#2b2119; cursor:pointer;"><i class="fas fa-chart-simple"></i> ক্লিক করে রিভিশন নাও</button>
+            </div>
+            <div style="background: #584333; border-radius: 40px; padding: 20px; max-width: 260px; text-align: center;">
+                <i class="fas fa-hourglass-half"></i> <strong>শর্টকাট ট্যাব</strong><br>
+                📌 সময়কাল: ১৬০০ – ১৭৫০ (শীর্ষ)<br>
+                📌 প্রতিনিধি: কোলবার্ট (ফ্রান্স), Cromwellian Navigation Acts<br>
+                📌 সমালোচক: অ্যাডাম স্মিথ<br>
+                📌 উত্তরাধিকার: উপনিবেশিক কাঠামো, শুল্ক যুদ্ধ, পুঁজির আদি সঞ্চয়
+            </div>
+        </div>
+        <p style="margin-top: 30px;"><i class="fas fa-quote-left"></i> মিস্টার মার্চেন্ট বলছেন: “বশে রেখো উপনিবেশ, রপ্তানি করো পণ্য, আর সোনার থলে ভারী করো – এটাই মার্কেন্টাইলবাদের সারাংশ। ৪-টি 'স' বারবার পড়লে তুমি কখনো ভুলবে না।”</p>
+    </div>
+
+    <!-- ঐতিহাসিক উদাহরণ নেভিগেশন অ্যাক্ট -->
+    <div class="mercantile-card" style="margin-top: 10px; text-align: center;">
+        <i class="fas fa-ship" style="font-size:2rem; color:#c68b36;"></i>
+        <h3>📜 নেভিগেশন অ্যাক্টস (১৬৫১) – ইংল্যান্ডের ক্ষমতার নেপথ্য</h3>
+        <p>ইংল্যান্ড আইন করে যে, উপনিবেশগুলোর পণ্য শুধুমাত্র ইংরেজ জাহাজে পরিবহিত হবে। এটি মার্কেন্টাইলবাদের সবচেয়ে কুখ্যাত উদাহরণ – যার ফলে আমেরিকার উপনিবেশগুলো ক্ষিপ্ত হয়ে শেষ পর্যন্ত স্বাধীনতা যুদ্ধের পথ বেছে নেয়। সুতরাং মার্কেন্টাইলবাদ সরাসরি আমেরিকান বিপ্লবকেও প্রভাবিত করে।</p>
+    </div>
+</main>
+
+<footer>
+    <i class="fas fa-coins" style="font-size: 2rem; color:#bf8b3a;"></i>
+    <p style="margin-top: 12px;">The Gold Reserve : মার্কেন্টাইলবাদ – সংজ্ঞা, বৈশিষ্ট্য, প্রভাব ও পতনের সম্পূর্ণ বিশ্লেষণ</p>
+    <p>তুমি চাইলে এই HTML-এ নিজস্ব বাক্য ও তথ্য সংযোজন করতে পারো। ভিন্টেজ নটিক্যাল ডিজাইন, কার্টুন গাইড এবং ‘৪-টি স’ ফর্মুলা দ্রুত মুখস্থ নিশ্চিত করে।</p>
+    <small>© স্বর্ণলালসা থেকে বিশ্ব বাণিজ্য – ইতিহাসের পাঠ</small>
+</footer>
+
+<script>
+    const guide = document.getElementById('merchantGuide');
+    guide.addEventListener('click', () => {
+        alert("⚓ মিস্টার মার্চেন্ট বলছে: মার্কেন্টাইলবাদ মানে সোনা জমানো, রপ্তানি > আমদানি, উপনিবেশ শোষণ, আর শুল্ক দিয়ে বিদেশি পণ্য ঠেকানো। মনে রাখবে — ৪টি 'স' : সোনা, সুরক্ষা, স্বার্থ, সাম্রাজ্য!");
+    });
+
+    const btn = document.getElementById('revisionBtn');
+    btn.addEventListener('click', () => {
+        alert("📘 দ্রুত রিভিশন: \nমার্কেন্টাইলবাদ = অর্থনৈতিক জাতীয়তাবাদ \n১. মূল্যবান ধাতু সঞ্চয় \n২. অনুকূল বাণিজ্য ভারসাম্য \n৩. উপনিবেশ ও কাঁচামাল নিয়ন্ত্রণ \n৪. উচ্চ শুল্ক ও রাষ্ট্রীয় সহায়তা \nপ্রভাব: সাম্রাজ্যবাদী যুদ্ধ, ত্রিভুজ বাণিজ্য, শিল্পায়ন। \nপতন: অ্যাডাম স্মিথের The Wealth of Nations + শিল্প বুর্জোয়াদের মুক্ত বাণিজ্য দাবি।");
+    });
+
+    // স্ক্রল অ্যানিমেশন
+    const cards = document.querySelectorAll('.mercantile-card, .impact-list');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                e.target.style.opacity = '1';
+                e.target.style.transform = 'translateY(0px)';
+            }
+        });
+    }, { threshold: 0.1 });
+    cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(25px)';
+        card.style.transition = '0.5s ease';
+        observer.observe(card);
+    });
+</script>
+</body>
+</html>
